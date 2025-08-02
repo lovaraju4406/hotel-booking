@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking - Guntur & Surrounding</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hotel Booking - Guntur & Surrounding (100km)</h1>
+        <div class="search-form">
+            <input type="text" id="location" placeholder="Enter Location (Guntur or within 100km)" />
+            <input type="date" id="checkin" placeholder="Check-in Date" />
+            <input type="date" id="checkout" placeholder="Check-out Date" />
+            <select id="guests">
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+            </select>
+            <input type="number" id="priceFilter" placeholder="Max Price (₹)" />
+            <button onclick="searchHotels()">Search Hotels</button>
+        </div>
+        <div class="hotel-list" id="hotel-list">
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
